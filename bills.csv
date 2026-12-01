@@ -1,16 +1,15 @@
-name,start,end,billed,ct
-Renosterberg Hotel,129843,133050,3206.38,1
-AA Lone Star Tower,26468,27829,1361.07,1
-Eskom Petrusville,117426,123313,5887.62,1
-Keutjieskloof Clinic,21358,22714,1356.40,1
-MTN Tower Keurt (NEW),86,4740,4654.21,1
-MTN Tower T100969,5260,5786,526.13,1
-Nature Reserve,24493,25744,1250.97,1
-Police Station,19467,21152,1684.98,1
-SAPS Philipstown (NEW),51,4496,4445.25,1
-Vodacom Tower,49311,52377,3066.85,1
-Vodacom Tower Petrusville,51403,55065,3661.32,1
-Water Treatment Works,1850920,1899811,48891.48,1
-Eastside Chickenland Nandos,2817706,2856301,13518.5;7183.0;17893.5,1
-Eastside Incomer 2,983562,999283,65782.0;27723.75;63643.25,10
-New Site Name,12345,13000,1,655.00
+name,start,end,ct,billed,actual_kwh,total_billed,difference,verdict
+Renosterberg - Waterfront Boutique Hotel,129843,133050,1,3206.38,3207,3206.38,0.62,MATCH
+Vanderkloof - AA Lone Star Tower,26468,27829,1,1361.07,1361,1361.07,-0.07,MATCH
+Vanderkloof - Eskom Petrusville,117426,123313,1,5887.62,5887,5887.62,-0.62,MATCH
+Vanderkloof - Keutjieskloof Clinic,21358,22714,1,1356.40,1356,1356.40,-0.40,MATCH
+Vanderkloof - MTN Tower Keurt (NEW),86,4740,1,4654.21,4654,4654.21,-0.21,MATCH
+Vanderkloof - MTN Tower T100969 Philipstown,5260,5786,1,526.13,526,526.13,-0.13,MATCH
+Vanderkloof - Nature Reserve,24493,25744,1,1250.97,1251,1250.97,0.03,MATCH
+Vanderkloof - Police Station,19467,21152,1,1684.98,1685,1684.98,0.02,MATCH
+Vanderkloof - SAPS Philipstown (NEW),51,4496,1,4445.25,4445,4445.25,-0.25,MATCH
+Vanderkloof - Vodacom Tower,49311,52377,1,3066.85,3066,3066.85,-0.85,MATCH
+Vanderkloof - Vodacom Tower Petrusville,51403,55065,1,3661.32,3662,3661.32,0.68,MATCH
+Vanderkloof - Water Treatment Works,1850920,1899811,1,48891.48,48891,48891.48,-0.48,MATCH
+Eastside - Chickenland Nandos (3P),2817706,2856301,1,38595,38595,38595,0,MATCH
+Eastside - Incomer 2 SS Billing (3P),983562,999283,10,157149,157210,157149,61,FAIL
